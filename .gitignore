@@ -1,3 +1,6 @@
 .env
-input.txt
-*/real
+*.*~
+# Ignore Advent of Code 2022 personal puzzle inputs
+/AoC_2022/day_*/input.txt
+# Advent of Code — personal puzzle inputs for all years
+/[0-9][0-9][0-9][0-9]/input/real/
