@@ -2,7 +2,8 @@
 
 # Advent of Code — personal puzzle inputs
 /[0-9][0-9][0-9][0-9]/input/real/
-/[0-9][0-9][0-9][0-9]/day_*/input.txt
+/[0-9][0-9][0-9][0-9]/[Dd]ay_*/input.txt
+/2021/Day_1/depthData.txt
 # Written by Tools/GetPuzzle.py
 /[0-9][0-9][0-9][0-9]/input/*.txt
 
@@ -20,6 +21,9 @@
 
 # Emacs autosave files
 \#*\#
+
+# Java compiled files
+*.class
 
 # Python
 .venv/
