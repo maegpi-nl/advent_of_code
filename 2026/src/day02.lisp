@@ -1,4 +1,4 @@
-;; Advent of Code 2026
+;; Advent of Code p2026
 ;; Day 2
 ;; Mat's Answer Donut Steel
 ;; 2026-12-10
